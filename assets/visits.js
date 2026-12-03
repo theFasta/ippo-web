@@ -1,6 +1,6 @@
 // Anonymous visit counter: page, language and event, nothing about the
 // visitor. No cookies, no identifiers, no libraries.
-// The receiving script is tool/site/visits.gs in the app repo.
+// The receiving script is tool/sheet/apps_script.gs in the app repo.
 (function () {
   'use strict';
   var COUNTER = ''; // Apps Script web app URL
