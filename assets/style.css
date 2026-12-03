@@ -112,3 +112,54 @@ footer.site a { color: var(--text-2); text-decoration: none; margin-right: 16px;
 .store-badge img { height: 60px; width: auto; }
 .store-note { margin: 10px 0 0; font-size: 14px; color: var(--text-3); }
 
+
+
+/* Kana charts */
+.chart-page main { padding-top: 32px; padding-bottom: 40px; }
+.chart-page h1 { font-size: 34px; margin: 0 0 10px; }
+.chart-page h2 { font-size: 20px; margin: 28px 0 12px; }
+.chart-page .intro { color: var(--text-2); line-height: 1.6; margin: 0 0 16px; max-width: 680px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 0; }
+.actions button {
+  font: inherit; font-weight: 600; padding: 10px 16px; border-radius: 10px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+}
+.charts { display: grid; grid-template-columns: 5fr 3.2fr; gap: 0 32px; }
+table.kana { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.kana th { color: var(--text-3); font-size: 13px; font-weight: 600; padding: 4px 0; }
+table.kana tbody td { background: var(--surface); border: 1px solid var(--line); text-align: center; padding: 6px 0; }
+table.kana thead td, table.kana tbody th { width: 32px; }
+table.kana td b { display: block; font-size: 28px; font-weight: 500; line-height: 1.25; white-space: nowrap; }
+table.kana td i { display: block; font-style: normal; font-size: 13px; color: var(--text-2); }
+.after { max-width: 760px; }
+.cta { margin-top: 32px; }
+.chart-page .cta h2 { margin-top: 0; }
+.cta .store-badge { margin-top: 16px; }
+.tips { padding-left: 20px; color: var(--text-2); line-height: 1.7; }
+.tips b { color: var(--text); }
+.alike, .words { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.alike li, .words li {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 14px; color: var(--text-2); font-size: 14px; line-height: 1.5;
+}
+.alike span + span { margin-left: 12px; }
+.alike b, .words b { color: var(--text); font-size: 22px; font-weight: 500; }
+.print-only { display: none; }
+
+@media (max-width: 720px) {
+  .charts { grid-template-columns: 1fr; }
+}
+
+@media print {
+  @page { margin: 10mm; }
+  :root { --bg: #fff; --surface: #fff; --text: #000; --text-2: #333; --text-3: #555; --line: #999; }
+  .chart-page header.site, .chart-page footer.site, .chart-page .intro, .actions, .after { display: none; }
+  .chart-page main { padding: 0 1px; }
+  .chart-page h1 { font-size: 20pt; margin: 0; }
+  .chart-page h2 { font-size: 11pt; margin: 8pt 0 4pt; }
+  .charts { grid-template-columns: 5fr 3.2fr; gap: 0 8mm; }
+  table.kana tbody td { padding: 1pt 0; }
+  table.kana td b { font-size: 18pt; line-height: 1.1; }
+  table.kana td i { font-size: 8.5pt; }
+  .print-only { display: block; margin: 8pt 0 0; font-size: 9pt; text-align: right; }
+}
