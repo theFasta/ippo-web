@@ -186,6 +186,7 @@ def page(kana, lang):
 <link rel="alternate" hreflang="x-default" href="{SITE}{PATHS[kana, 'en']}">
 <link rel="icon" href="{up}assets/icon.png">
 <link rel="stylesheet" href="{up}assets/style.css">
+<script src="{up}assets/visits.js" defer></script>
 </head>
 <body class="chart-page">
 
