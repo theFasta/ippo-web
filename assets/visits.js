@@ -3,7 +3,7 @@
 // The receiving script is tool/sheet/apps_script.gs in the app repo.
 (function () {
   'use strict';
-  var COUNTER = ''; // Apps Script web app URL
+  var COUNTER = 'https://script.google.com/macros/s/AKfycbw_-2GrGixYIw5OsJEgEbPusq0f7llsU2wHCq6FlZ4AZVF1Fo6Rn2BlA4T4YXNoEBxIPw/exec'; // Apps Script web app URL
   if (!COUNTER || location.hostname !== 'learnippo.com') return;
 
   var path = location.pathname;
