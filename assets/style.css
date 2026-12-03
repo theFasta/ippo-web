@@ -163,3 +163,16 @@ table.kana td i { display: block; font-style: normal; font-size: 13px; color: va
   table.kana td i { font-size: 8.5pt; }
   .print-only { display: block; margin: 8pt 0 0; font-size: 9pt; text-align: right; }
 }
+
+/* Chart buttons on the home page */
+.chart-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+.chart-links a {
+  display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px;
+  background: var(--surface-2); border: 2px solid var(--accent); color: var(--text-2);
+  text-decoration: none; font-size: 13.5px; line-height: 1.4;
+}
+.chart-links b { font-size: 38px; line-height: 1; color: var(--accent); }
+.chart-links strong { display: block; font-size: 17px; color: var(--text); }
+@media (max-width: 480px) { .chart-links { grid-template-columns: 1fr; } }
+/* On phones the header logo is enough: the buttons move up */
+@media (max-width: 720px) { .hero .icon { display: none; } }
